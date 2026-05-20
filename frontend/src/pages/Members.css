@@ -1,0 +1,114 @@
+.members-page {
+    animation: fadeIn var(--transition-normal) ease;
+}
+
+.members-table-container {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    margin-top: 1.5rem;
+}
+
+.members-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.members-table th {
+    background: #f8fafc;
+    padding: 1.25rem 1.5rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid var(--border);
+    font-family: 'Outfit', sans-serif;
+}
+
+.members-table td {
+    padding: 1.15rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-main);
+    font-size: 0.95rem;
+    vertical-align: middle;
+}
+
+.members-table tr:last-child td {
+    border-bottom: none;
+}
+
+.members-table tbody tr {
+    transition: background-color var(--transition-fast);
+}
+
+.members-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 99px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.status-badge.active {
+    background: var(--success-light);
+    color: var(--success-color);
+    border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+.status-badge.inactive, .status-badge.blocked {
+    background: var(--danger-light);
+    color: var(--danger-color);
+    border: 1px solid rgba(239, 68, 68, 0.15);
+}
+
+/* Action Buttons */
+.action-btn.edit-sm, 
+.action-btn.delete-sm {
+    padding: 0.4rem 0.85rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    border: 1px solid transparent;
+    margin-right: 0.5rem;
+}
+
+.action-btn.edit-sm {
+    background: var(--primary-light);
+    color: var(--primary-color);
+}
+
+.action-btn.edit-sm:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+.action-btn.delete-sm {
+    background: var(--danger-light);
+    color: var(--danger-color);
+}
+
+.action-btn.delete-sm:hover {
+    background: var(--danger-color);
+    color: white;
+}

@@ -1,0 +1,173 @@
+.fines-page {
+    animation: fadeIn var(--transition-normal) ease;
+}
+
+.summary-cards {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.card {
+    padding: 1.75rem 2rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-bounce);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card h3 {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.card .amount {
+    font-size: 2.3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Specific Card Themes */
+.card.unpaid {
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border-color: rgba(245, 158, 11, 0.15);
+}
+
+.card.unpaid .amount {
+    color: var(--warning-color);
+}
+
+.card.collected {
+    background: linear-gradient(135deg, #f0fdf4 0%, #d1fae5 100%);
+    border-color: rgba(16, 185, 129, 0.15);
+}
+
+.card.collected .amount {
+    color: var(--success-color);
+}
+
+/* Fines Table */
+.fines-table-container {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+.fines-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.fines-table th {
+    background: #f8fafc;
+    padding: 1.25rem 1.5rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid var(--border);
+    font-family: 'Outfit', sans-serif;
+}
+
+.fines-table td {
+    padding: 1.15rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-main);
+    font-size: 0.95rem;
+    vertical-align: middle;
+}
+
+.fines-table tr:last-child td {
+    border-bottom: none;
+}
+
+.fines-table tbody tr {
+    transition: background-color var(--transition-fast);
+}
+
+.fines-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+.fine-amount {
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 99px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.status-badge.unpaid {
+    background: var(--danger-light);
+    color: var(--danger-color);
+    border: 1px solid rgba(239, 68, 68, 0.15);
+}
+
+.status-badge.paid {
+    background: var(--success-light);
+    color: var(--success-color);
+    border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+/* Pay Fine Action Button */
+.action-btn.pay-btn {
+    background: var(--success-gradient);
+    color: white;
+    border: none;
+    padding: 0.5rem 1.15rem;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: all var(--transition-normal);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.action-btn.pay-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+.action-btn.pay-btn:active {
+    transform: translateY(0);
+}
+
+.text-muted {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
